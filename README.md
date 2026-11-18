@@ -24,6 +24,7 @@
 
 | 자격증 | 발급 기관 | 취득 |
 |---|---|---|
+| [DSAC Programmer 3급](https://goeun-portfolio.vercel.app/images/certifications/dsac-programmer.jpg) | 한국생산성본부(KPC) · Data Programming 모듈 합격 | 2026.09 |
 | [KNIME Basic Proficiency (L1)](https://www.credly.com/badges/86366436-5b61-4b3e-b541-ccdf753463fa) | KNIME AG · UCSD 퀄컴연구소 AI 연구 연수 중 취득 | 2026.02 |
 
 <br>
