@@ -56,6 +56,7 @@
 
 | 프로젝트 | 내용 | 스택 |
 |---|---|---|
+| [scholarfit](https://github.com/gksrhdms/scholarfit) | 통합 장학금 추천 플랫폼 (캡스톤디자인, 4인 팀). DB 설계, 공공데이터 수집, Google OAuth · Calendar 연동 담당 | `Supabase` `PostgreSQL` `Python` `React` |
 | [vintage-shop](https://github.com/gksrhdms/vintage-shop) | 빈티지 의류 쇼핑몰. 토스 결제, 주문·배송 조회까지 실제 운영 | `Django` `Render` `Neon` |
 | [ai-copy-validator](https://github.com/gksrhdms/ai-copy-validator) | 광고 카피 A/B 테스트 자동화. 가상 페르소나 8명의 반응을 LLM으로 시뮬레이션해 카피를 평가 | `FastAPI` `Gemini API` `PostgreSQL` |
 | [부딪힘소리](https://github.com/gksrhdms/thesoundofus) | 인터뷰 매거진. 마우스에 밀려나는 타이포그래피를 바닐라 JS로 구현 | `HTML` `CSS` `JS` |
